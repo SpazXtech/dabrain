@@ -1,7 +1,7 @@
-# DaBrain
+# DaBrain — a little more headspace
 
-DaBrain is a calmer way to sort thoughts, find focus, and choose a next step. This repository contains the public coming-soon landing page.
+This repository hosts the DaBrain concept experience: an interactive preview of catching a thought, finding a next step, receiving a gentle nudge, and taking a breath. DaBrain is coming soon; sample prompts are illustrative and are not confirmed app features or medical guidance.
 
 ## GitHub Pages
 
-The site is a single static `index.html` file. In repository **Settings → Pages**, choose **Deploy from a branch**, select `main` and `/(root)`, then save.
+A static, buildless site. GitHub Pages deploys from `main` at the repository root.
